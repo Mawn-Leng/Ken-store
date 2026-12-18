@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbf8f7">
+<title>Mạnh Lăng Store — Khu CTV</title>
+<style>
+:root{--ink:#241b2b;--plum:#4b2948;--muted:#705f70;--line:#e7dce5;--lilac:#f4eaf3;--lilac2:#ead8e9;--gold:#d59b27;--green:#eaf7ef;--greenline:#8bc7a6}
+*{box-sizing:border-box} body{margin:0;background:#faf8f6;color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header{height:88px;background:#fffdfc;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:12px}.back{width:58px;height:58px;border:2px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:34px;color:var(--plum);background:#faf5fa}
+.logo{width:58px;height:58px;border-radius:19px;background:linear-gradient(145deg,#ffeaa3,#dca62f);border:2px solid #efb93e;display:grid;place-items:center;font-size:31px;box-shadow:0 5px 14px #9b762333}
+.brandname{font-size:25px;font-weight:950;letter-spacing:-1.2px;line-height:1}.brandname span{color:#a56c21}.by{font-size:12px;letter-spacing:3px;font-weight:800;color:#796879;margin-top:5px}
+.support{font-weight:800;color:#75536f;font-size:17px;white-space:nowrap}
+main{max-width:900px;margin:auto;padding:14px 16px 110px}
+.account{position:sticky;top:88px;z-index:4;background:var(--green);border:1.5px solid var(--greenline);border-radius:25px;padding:14px 15px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 8px 24px #55404b12;margin-bottom:10px}
+.account-label{font-size:17px;font-weight:900;color:#285541;line-height:1.5}.dot{font-size:17px;margin-right:7px}
+.pills{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.pill{border-radius:30px;padding:9px 12px;font-size:14px;font-weight:900;white-space:nowrap;background:#f9fffb;color:#315b48}.pill.purple{background:#eadff0;color:#56375f}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:linear-gradient(180deg,#f8f1f7 0,#fff 37%);border:1.5px solid var(--line);border-radius:27px;padding:17px 15px 15px;box-shadow:0 2px 4px #37223b08;display:flex;flex-direction:column;min-width:0}
+.cardtop{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.heart{width:40px;height:40px;border-radius:14px;background:#f0e1ef;color:#75466e;display:grid;place-items:center;font-size:24px}.duration{border:1.5px solid #dfd0dc;background:#fffdfd;border-radius:25px;padding:7px 10px;color:#766474;font-weight:850;font-size:14px;white-space:nowrap}
+h2{font-size:24px;margin:0 0 7px;font-weight:950;letter-spacing:-.7px}.price{font-size:25px;font-weight:950;margin:0 0 20px;white-space:nowrap}.price small{font-size:15px;color:#766b79;font-weight:650}
+h3{font-size:18px;margin:0 0 9px;font-weight:900}
+.apps{display:grid;gap:7px}.app{border:1.5px solid #dfcfe0;background:#f5edf4;border-radius:14px;padding:8px 10px;display:flex;align-items:center;gap:9px;font-size:17px;font-weight:650;color:#4b2948;min-height:47px}.appicon{width:31px;height:31px;flex:0 0 31px;border-radius:9px;background:#fff;display:grid;place-items:center;font-size:19px}
+hr{border:0;border-top:1px solid #e9e0e8;margin:13px 0}
+.platform{border:1.5px solid #c8a9ca;background:#f0e2f0;color:#4b2948;border-radius:17px;padding:13px;font-size:17px;font-weight:900;line-height:1.4;margin-bottom:12px}
+.features{list-style:none;margin:0 0 17px;padding:0;display:grid;gap:9px;font-size:17px;line-height:1.4}.features li:before{content:"✓";font-weight:950;color:#a07142;margin-right:8px}
+.choose{margin-top:auto;border:0;background:var(--plum);color:#fff;border-radius:22px;padding:16px 10px;font-size:18px;font-weight:950;min-height:62px;cursor:pointer}
+nav{position:fixed;z-index:8;bottom:12px;left:12px;right:12px;max-width:880px;margin:auto;background:#fffdfd;border:1.5px solid #d8c7d7;border-radius:34px;padding:6px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 8px 30px #37223b1a}
+nav button{border:0;background:transparent;color:#665766;border-radius:27px;padding:9px 2px 7px;font-size:13px;font-weight:850;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer}
+nav button.active{background:linear-gradient(135deg,#f6edf6,#e5d3e6);color:#512c50;box-shadow:inset 0 0 0 1px #d9c2d9}
+.navicon{font-size:22px;line-height:1}
+.toast{position:fixed;inset:0;background:#20162277;display:none;align-items:center;justify-content:center;padding:22px;z-index:20}.dialog{background:#fff;border-radius:24px;padding:24px;max-width:360px;width:100%;box-shadow:0 15px 50px #0003}.dialog h2{font-size:23px}.dialog p{color:#665766;line-height:1.5}.dialog button{width:100%;padding:13px;border:0;border-radius:14px;background:var(--plum);color:white;font-weight:850;font-size:16px}
+@media(min-width:700px){main{padding-left:22px;padding-right:22px}.grid{gap:18px}.card{padding:22px}.account{padding:18px 22px}.account-label{font-size:20px}.pill{font-size:16px}.app{font-size:19px}.platform,.features{font-size:19px}}
+@media(max-width:370px){header{padding:10px}.back{width:48px;height:48px}.logo{width:48px;height:48px}.brandname{font-size:20px}.support{font-size:14px}.account{align-items:flex-start;flex-direction:column}.pills{justify-content:flex-start}.card{padding:13px 11px}.duration{font-size:12px}.price{font-size:22px}.app{font-size:15px}.platform,.features{font-size:15px}.choose{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">
+  <div class="back" aria-label="Quay lại">‹</div>
+  <div class="logo">💛</div>
+  <div><div class="brandname">Mạnh Lăng<span>Store</span></div><div class="by">BY LMD</div></div>
+ </div>
+ <div class="support">☏ Hỗ trợ</div>
+</header>
+<main>
+ <section class="account">
+  <div class="account-label"><span class="dot">●</span> Tài khoản CTV</div>
+  <div class="pills"><span class="pill">Đã đóng phí</span><span class="pill purple">Còn 0 lượt mua</span></div>
+ </section>
+ <section class="grid" id="plans"></section>
+</main>
+<nav aria-label="Điều hướng">
+ <button><span class="navicon">⌂</span>Cửa hàng</button>
+ <button><span class="navicon">⌕</span>Tra cứu</button>
+ <button class="active"><span class="navicon">♧</span>Khu CTV</button>
+ <button><span class="navicon">♙</span>Tài khoản</button>
+</nav>
+<div class="toast" id="modal" role="dialog" aria-modal="true">
+ <div class="dialog"><h2 id="modalTitle">Chọn gói</h2><p>Đây là bản giao diện mẫu. Chức năng đặt mua và thanh toán cần được kết nối với hệ thống đơn hàng của bạn.</p><button onclick="closeModal()">Đã hiểu</button></div>
+</div>
+<script>
+const plans=[
+ {n:1,price:"25.000đ",term:"6 tháng",apps:[["💛","Locket Gold"],["🟢","Spotify Premium"]],platform:"Dùng được trên Android và iPhone",features:["1 lượt mua CTV","Photobooth và bộ lọc màu miễn phí"]},
+ {n:2,price:"35.000đ",term:"Vĩnh viễn",apps:[["💛","Locket Gold"],["🟢","Spotify Premium"],["▶️","YouTube Premium"],["🟠","SoundCloud Go+"]],platform:"Dùng được trên Android và iPhone",features:["2 lượt mua CTV","Photobooth và bộ lọc màu miễn phí"]},
+ {n:3,price:"50.000đ",term:"Vĩnh viễn",apps:[["💛","Locket Gold"],["🟢","Spotify Premium"],["▶️","YouTube Premium"],["🟠","SoundCloud Go+"],["💗","Meitu & Wink VIP+ (tặng kèm trên iPhone)"]],platform:"Dùng được trên Android và iPhone",features:[]},
+ {n:4,price:"20.000đ",term:"1 năm",apps:[["💛","Locket Gold"],["🟢","Spotify Premium"]],platform:"Chỉ dùng được trên iPhone",features:["1 lượt mua CTV","3 lượt AI/ngày"]},
+ {n:5,price:"30.000đ",term:"Vĩnh viễn",apps:[["💛","Locket Gold"],["🟢","Spotify Premium"]],platform:"Chỉ dùng được trên iPhone",features:["2 lượt mua CTV","5 lượt AI/ngày"]},
+ {n:6,price:"45.000đ",term:"Vĩnh viễn",apps:[["💛","Locket Gold"],["🟢","Spotify Premium"],["▶️","YouTube Premium"]],platform:"Chỉ dùng được trên iPhone",features:["3 lượt mua CTV","5 lượt AI/ngày"]}
+];
+document.getElementById("plans").innerHTML=plans.map(p=>`
+ <article class="card">
+  <div class="cardtop"><span class="heart">♡</span><span class="duration">${p.term}</span></div>
+  <h2>Gói ${p.n}</h2><div class="price">${p.price} <small>/ gói</small></div>
+  <h3>Ứng dụng hỗ trợ</h3>
+  <div class="apps">${p.apps.map(a=>`<div class="app"><span class="appicon">${a[0]}</span><span>${a[1]}</span></div>`).join("")}</div>
+  <hr><div class="platform">${p.platform}</div>
+  <ul class="features">${p.features.map(f=>`<li>${f}</li>`).join("")}</ul>
+  <button class="choose" onclick="openModal(${p.n})">Chọn gói ${p.n}</button>
+ </article>`).join("");
+function openModal(n){document.getElementById("modalTitle").textContent="Bạn chọn Gói "+n;document.getElementById("modal").style.display="flex"}
+function closeModal(){document.getElementById("modal").style.display="none"}
+document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active")}));
+</script>
+</body></html>
